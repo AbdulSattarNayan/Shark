@@ -1,0 +1,52 @@
+:root{
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --primary:#6c5ce7;
+  --accent:#4f46e5;
+  --border:#e6e9ef;
+  --radius:12px;
+  --shadow: 0 10px 30px rgba(16,24,40,0.06);
+  --text:#111827;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, Arial, sans-serif;}
+body{background:var(--bg); color:var(--text);}
+
+/* navbar */
+.navbar{ background:var(--card); padding:14px 20px; display:flex; justify-content:space-between; border-bottom:1px solid var(--border); }
+.brand{ font-weight:700; }
+.nav-links a{ margin-left:14px; color:var(--muted); text-decoration:none; }
+
+/* login container */
+.login-container{ max-width:420px; margin:60px auto; padding:0 14px; }
+.card{ background:var(--card); border-radius:12px; padding:28px; box-shadow:var(--shadow); border:1px solid rgba(16,24,40,0.03); }
+
+#loginForm h2{ margin:0 0 14px; font-size:22px; font-weight:700; }
+#loginForm label{ display:block; font-size:13px; color:var(--muted); margin-top:10px; }
+#loginForm input{ width:100%; padding:12px 14px; margin-top:8px; border-radius:8px; border:1px solid var(--border); outline:none; }
+#loginForm input:focus{ box-shadow: 0 8px 20px rgba(79,70,229,0.06); border-color: rgba(79,70,229,0.22); }
+
+.form-actions{ margin-top:16px; display:flex; gap:10px; align-items:center; }
+.btn-primary{ padding:10px 16px; border-radius:8px; border:none; cursor:pointer; font-weight:600; background:linear-gradient(90deg,var(--primary),var(--accent)); color:#fff; }
+.btn-back{ padding:10px 12px; border-radius:8px; border:1px solid var(--border); background:#fff; cursor:pointer; color:var(--text); }
+
+@media (max-width:520px){
+  .login-container{ margin:20px 12px; }
+  .card{ padding:18px; }
+}
+.input-field {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+.input-field:focus {
+  border-color: #6366f1; /* same purple as your button */
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+}
